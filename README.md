@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,41 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# Student Profile Dashboard
+
+A React application that displays student profiles, skills, and interactive counters.
+
+## Features
+
+- Display student information
+- Show student skills
+- Interactive score counter
+- React state management
+- Reusable components
+
+## Technologies Used
+
+- React
+- JavaScript
+- CSS
+- Vite
+
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/yourusername/student-profile-dashboard.git
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+## Author
+
+James Namata
+>>>>>>> f190c9fb913147848cf7e8b6c16257974e69ed53
